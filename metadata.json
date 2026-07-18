@@ -1,0 +1,6 @@
+{
+  "name": "PingMe",
+  "description": "A clean, private real-time chat application powered by React, Tailwind, and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
